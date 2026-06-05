@@ -25,24 +25,33 @@ export default function Skills() {
   const [experiences] = useState([
     {
       id: 1,
+      company: "Freelance",
+      role: "Frontend Developer",
+      period: "Nov 2025 - Apr 2026",
+      description:
+        "Developing custom web applications, business websites, admin dashboards, portfolio websites, and full-stack MERN solutions for clients. Responsible for requirement gathering, UI/UX implementation, API development, database design, deployment on Vercel/Render, and ongoing maintenance. Leveraging ReactJS, Node.js, Express.js, MongoDB, Tailwind CSS, and modern development practices to deliver scalable and responsive applications.",
+      logo: "/assets/freelance.png",
+    },
+    {
+      id: 2,
       company: "BrightPeers Tech Solutions Pvt Ltd",
       role: "Full Stack Developer",
-      period: "2024 - Oct 2025",
+      period: "Jun 2024 - Oct 2025",
       description:
         "Developing modules for Campaign Finance Report, Lobbyist, and Statement of Interest systems in the U.S. election domain using ReactJS, .NET Core, and MySQL. Working across both frontend and backend layers to enhance performance, integrate APIs, and improve efficiency. Collaborating with the team for client communication, refining functionalities, and contributing to full-stack development workflows.",
       logo: "/assets/brightpeers.svg",
     },
     {
-      id: 2,
+      id: 3,
       company: "Latitude Technolabs Pvt Ltd",
       role: "React JS Developer",
-      period: "2022 - 2024",
+      period: "Jun 2022 - May 2024",
       description:
         "Worked on end-to-end development of real estate, food delivery, and project management applications using ReactJS, Redux-Saga, NodeJS, and PHP integrations. Contributed to major projects like KeyCMA, Hungry in Hochatown, Winning Market, and Project Trace with focus on UI performance and clean architecture. Collaborated with cross-functional teams to deliver scalable features, ensure smooth user experiences, and also mentored interns.",
       logo: "/assets/latitude.svg",
     },
     {
-      id: 3,
+      id: 4,
       company: "Elsner Technologies Pvt Ltd",
       role: "Software Engineer (Intern)",
       period: "Jan 2022 - May 2022",

@@ -16,7 +16,7 @@ export default function App() {
       <Home />
       <Skills />
       <About />
-      {/* <Projects /> */}
+      <Projects />
       <Contact />
       <Footer />
     </div>
