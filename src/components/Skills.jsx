@@ -8,8 +8,14 @@ import {
   FaBootstrap,
 } from "react-icons/fa";
 import { RiTailwindCssFill } from "react-icons/ri";
-import { SiExpress, SiMui } from "react-icons/si";
-
+import {
+  SiExpress,
+  SiMui,
+  SiTypescript,
+  SiMysql,
+  SiHtml5,
+  SiCss3,
+} from "react-icons/si";
 export default function Skills() {
   const [skills] = useState([
     { id: 1, name: "JavaScript", icon: <FaJs size={50} /> },
@@ -17,9 +23,13 @@ export default function Skills() {
     { id: 3, name: "Node.js", icon: <FaNodeJs size={50} /> },
     { id: 4, name: "Express.js", icon: <SiExpress size={50} /> },
     { id: 5, name: "MongoDB", icon: <FaDatabase size={50} /> },
-    { id: 6, name: "Tailwind", icon: <RiTailwindCssFill size={50} /> },
-    { id: 7, name: "Bootstrap", icon: <FaBootstrap size={50} /> },
-    { id: 8, name: "Material UI", icon: <SiMui size={50} /> },
+    { id: 6, name: "MySQL", icon: <SiMysql size={50} /> },
+    { id: 7, name: "Tailwind", icon: <RiTailwindCssFill size={50} /> },
+    { id: 8, name: "Bootstrap", icon: <FaBootstrap size={50} /> },
+    { id: 9, name: "Material UI", icon: <SiMui size={50} /> },
+    { id: 10, name: "HTML5", icon: <SiHtml5 size={50} /> },
+    { id: 11, name: "TypeScript", icon: <SiTypescript size={50} /> },
+    { id: 12, name: "CSS3", icon: <SiCss3 size={50} /> },
   ]);
 
   const [experiences] = useState([

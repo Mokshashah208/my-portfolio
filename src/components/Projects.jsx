@@ -11,6 +11,14 @@ const projects = [
     image: "/assets/Student_Portal.png",
     link: "https://student-management-frontend-sigma-nine.vercel.app/",
   },
+  {
+    id: 2,
+    title: "Bloomed - Flower E-Commerce Platform",
+    description:
+      "A modern full-stack MERN e-commerce application for flower shopping featuring secure JWT authentication, product browsing with search, shopping cart, wishlist, order management, responsive UI, and role-based admin panel for product management. Built using React, Node.js, Express.js, MongoDB, Tailwind CSS, Redux Toolkit, and JWT Authentication.",
+    image: "/assets/Bloomed.png", // Save your screenshot with this name
+    link: "https://bloomed-fe-peach.vercel.app/",
+  },
 ];
 export default function Projects() {
   return (
